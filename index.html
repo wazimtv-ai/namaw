@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070b14">
+<meta name="description" content="NAMAW by ORZAY — fast, free and ad-free media downloader for direct media links you own or are permitted to download.">
+<title>NAMAW — ORZAY</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#" aria-label="ORZAY home">
+    <span class="brand-mark">◉</span><span>ORZAY <small>DIGITAL SERVICE</small></span>
+  </a>
+  <div class="top-actions">
+    <span class="free-pill">100% FREE</span>
+    <button class="icon-btn" id="langBtn" aria-label="Toggle language">EN</button>
+    <button class="icon-btn" id="menuBtn" aria-label="Menu">☰</button>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="eyebrow"><span class="pulse"></span><span data-bn="ORZAY-এর নতুন ডিজিটাল প্রোডাক্ট" data-en="A NEW DIGITAL PRODUCT BY ORZAY">ORZAY-এর নতুন ডিজিটাল প্রোডাক্ট</span></div>
+    <div class="app-logo"><span class="play">▶</span></div>
+    <h1>নামাও <span>NAMAW</span></h1>
+    <p class="tagline" data-bn="এক ক্লিকেই নামাও, ঝামেলামুক্ত থাকো!" data-en="One simple step. No unnecessary hassle.">এক ক্লিকেই নামাও, ঝামেলামুক্ত থাকো!</p>
+    <p class="subline" data-bn="দ্রুত • বিনামূল্যে • বিজ্ঞাপনমুক্ত" data-en="Fast • Free • Ad-free">দ্রুত • বিনামূল্যে • বিজ্ঞাপনমুক্ত</p>
+  </section>
+
+  <section class="download-card">
+    <div class="card-head">
+      <div><span class="tiny-label" data-bn="ডাউনলোড শুরু করুন" data-en="START A DOWNLOAD">ডাউনলোড শুরু করুন</span><h2 data-bn="ভিডিওর লিংক পেস্ট করুন" data-en="Paste your media link">ভিডিওর লিংক পেস্ট করুন</h2></div>
+      <span class="link-icon">↗</span>
+    </div>
+    <form id="downloadForm">
+      <label class="url-box">
+        <span>🔗</span>
+        <input id="mediaUrl" type="url" inputmode="url" placeholder="https://example.com/video.mp4" required>
+        <button type="button" id="pasteBtn" class="paste-btn" data-bn="পেস্ট" data-en="PASTE">পেস্ট</button>
+      </label>
+      <button class="download-btn" type="submit"><span>↓</span><span data-bn="ডাউনলোড লিংক তৈরি করুন" data-en="Prepare download">ডাউনলোড লিংক তৈরি করুন</span></button>
+    </form>
+    <div id="status" class="status" role="status" aria-live="polite">শুধু সরাসরি মিডিয়া ফাইলের লিংক ব্যবহার করুন (যেমন MP4, WebM, MP3)।</div>
+    <div id="result" class="result hidden">
+      <div class="result-meta"><span class="file-badge">MEDIA</span><div><strong id="fileName">Media file</strong><small id="fileHost"></small></div></div>
+      <a id="saveLink" class="save-btn" href="#" download>↓ <span data-bn="ফাইল ডাউনলোড করুন" data-en="Download file">ফাইল ডাউনলোড করুন</span></a>
+    </div>
+    <p class="legal-note" data-bn="শুধু নিজের তৈরি বা ডাউনলোডের অনুমতি আছে এমন কনটেন্ট ব্যবহার করুন। কিছু সাইট সরাসরি ডাউনলোড ব্লক করতে পারে।" data-en="Use only content you own or have permission to download. Some websites may block direct downloads.">শুধু নিজের তৈরি বা ডাউনলোডের অনুমতি আছে এমন কনটেন্ট ব্যবহার করুন। কিছু সাইট সরাসরি ডাউনলোড ব্লক করতে পারে।</p>
+  </section>
+
+  <section class="features">
+    <div class="section-title"><span data-bn="কেন NAMAW?" data-en="WHY NAMAW?">কেন NAMAW?</span><i></i></div>
+    <div class="feature-grid">
+      <article class="feature"><div class="feature-icon blue">ϟ</div><h3 data-bn="দ্রুত অভিজ্ঞতা" data-en="Fast experience">দ্রুত অভিজ্ঞতা</h3><p data-bn="সহজ ও হালকা ইন্টারফেস" data-en="A simple, lightweight interface">সহজ ও হালকা ইন্টারফেস</p></article>
+      <article class="feature"><div class="feature-icon red">ADS̸</div><h3 data-bn="কোনো বিজ্ঞাপন নেই" data-en="No advertisements">কোনো বিজ্ঞাপন নেই</h3><p data-bn="পরিষ্কার, বিরক্তিমুক্ত ব্যবহার" data-en="A clean, distraction-free experience">পরিষ্কার, বিরক্তিমুক্ত ব্যবহার</p></article>
+      <article class="feature"><div class="feature-icon blue">✓</div><h3 data-bn="নিরাপত্তাকে গুরুত্ব" data-en="Safety matters">নিরাপত্তাকে গুরুত্ব</h3><p data-bn="অপ্রয়োজনীয় অ্যাকাউন্ট লাগবে না" data-en="No unnecessary account required">অপ্রয়োজনীয় অ্যাকাউন্ট লাগবে না</p></article>
+      <article class="feature"><div class="feature-icon blue">∞</div><h3 data-bn="সম্পূর্ণ বিনামূল্যে" data-en="Completely free">সম্পূর্ণ বিনামূল্যে</h3><p data-bn="কোনো বাধ্যতামূলক সাবস্ক্রিপশন নেই" data-en="No mandatory subscription">কোনো বাধ্যতামূলক সাবস্ক্রিপশন নেই</p></article>
+    </div>
+  </section>
+
+  <section class="history">
+    <div class="history-head"><div><span class="tiny-label" data-bn="আপনার ব্রাউজারে" data-en="ON THIS DEVICE">আপনার ব্রাউজারে</span><h2 data-bn="সাম্প্রতিক লিংক" data-en="Recent links">সাম্প্রতিক লিংক</h2></div><button id="clearHistory" class="text-btn" data-bn="মুছুন" data-en="Clear">মুছুন</button></div>
+    <div id="historyList" class="empty-history">এখনো কোনো লিংক যোগ হয়নি।</div>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-brand">◉ ORZAY <span>×</span> <b>NAMAW</b></div>
+  <p data-bn="ORZAY-এর একটি ডিজিটাল প্রোডাক্ট" data-en="A digital product by ORZAY">ORZAY-এর একটি ডিজিটাল প্রোডাক্ট</p>
+  <small>© <span id="year"></span> ORZAY Digital Service. All rights reserved.</small>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
