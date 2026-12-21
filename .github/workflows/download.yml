@@ -1,0 +1,38 @@
+name: Video Downloader
+
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: 'ভিডিওর লিংক (YouTube বা Facebook)'
+        required: true
+      quality:
+        description: 'কোয়ালিটি (720 / 1080 / best)'
+        default: 'best'
+
+jobs:
+  download:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          pip install -q yt-dlp
+
+      - name: Download video
+        run: |
+          mkdir -p downloads
+          yt-dlp -f "bestvideo[height<=1080]+bestaudio/best" \
+            --merge-output-format mp4 \
+            -o "downloads/%(title)s.%(ext)s" \
+            "${{ github.event.inputs.url }}"
+
+      - name: Upload video
+        uses: actions/upload-artifact@v4
+        with:
+          name: downloaded-video
+          path: downloads/
